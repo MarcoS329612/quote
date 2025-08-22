@@ -1,0 +1,234 @@
+Component,Volume,Unit,Material,Vertices,Faces
+466_1,0.000070,mm³,Not specified,2072,2068
+STUD 0.375 _2_1,0.000004,mm³,Not specified,278,272
+STUD 0.375 _2_2,0.000004,mm³,Not specified,278,272
+3401_1,0.004409,mm³,Not specified,500,472
+3403 (1),0.000267,mm³,Not specified,188,172
+3403 (1)_1,0.000267,mm³,Not specified,188,172
+3401_2,0.004409,mm³,Not specified,500,472
+3403 (1)_2,0.000267,mm³,Not specified,188,172
+3403 (1)_3,0.000267,mm³,Not specified,188,172
+3702,0.001354,mm³,Not specified,832,800
+3704,0.000088,mm³,Not specified,24,12
+3704 (1),0.000226,mm³,Not specified,832,800
+472_1,0.001151,mm³,Not specified,1152,1128
+473_1,0.000445,mm³,Not specified,1376,1372
+474_1,0.000834,mm³,Not specified,2080,2044
+3702_1,0.001354,mm³,Not specified,832,800
+3704_1,0.000088,mm³,Not specified,24,12
+3704 (1)_1,0.000226,mm³,Not specified,832,800
+472_2,0.001151,mm³,Not specified,1152,1128
+473_2,0.000445,mm³,Not specified,1376,1372
+474_2,0.000834,mm³,Not specified,2080,2044
+3503_1,0.000599,mm³,Not specified,872,844
+2201_1,0.026080,mm³,Not specified,2674,2664
+518_1,0.000094,mm³,Not specified,1312,1308
+484_1,0.000079,mm³,Not specified,4324,5240
+2516_1,0.000012,mm³,Not specified,852,848
+3410,0.000714,mm³,Not specified,48,28
+3410_1,0.000714,mm³,Not specified,48,28
+484_2,0.000079,mm³,Not specified,4324,5240
+61000_1,0.000002,mm³,Not specified,278,272
+3506,0.000046,mm³,Not specified,874,844
+3505,0.000081,mm³,Not specified,874,844
+519_1,0.000054,mm³,Not specified,668,660
+48211410_1_2_Nip_Thrd(1)End_1_1,0.000008,mm³,Not specified,772,768
+3404,0.002025,mm³,Not specified,500,472
+3405,0.000120,mm³,Not specified,188,172
+3405_1,0.000120,mm³,Not specified,188,172
+3502,0.000058,mm³,Not specified,1332,1328
+028,0.000181,mm³,Not specified,4744,4744
+3404_1,0.002025,mm³,Not specified,500,472
+3405_2,0.000120,mm³,Not specified,188,172
+3405_3,0.000120,mm³,Not specified,188,172
+3404_2,0.002025,mm³,Not specified,500,472
+3405_4,0.000120,mm³,Not specified,188,172
+3405_5,0.000120,mm³,Not specified,188,172
+2301_1,0.020735,mm³,Not specified,1574,2200
+523_1,0.000883,mm³,Not specified,1412,1368
+523_2,0.000883,mm³,Not specified,1412,1368
+front_Side_Vert_Brace11_1,0.000651,mm³,Not specified,42,24
+BLOQUEO_BRACKET_1,0.000631,mm³,Not specified,30,16
+BLOQUEO_BRACKET_2,0.000631,mm³,Not specified,30,16
+413_1,0.001581,mm³,Not specified,8150,10466
+413,0.001214,mm³,Not specified,4772,4780
+20000_1,0.000030,mm³,Not specified,1542,1536
+DETC_Outstud_1,0.000008,mm³,Not specified,904,880
+3404_3,0.002025,mm³,Not specified,500,472
+3405_6,0.000120,mm³,Not specified,188,172
+3405_7,0.000120,mm³,Not specified,188,172
+3404_4,0.002025,mm³,Not specified,500,472
+3405_8,0.000120,mm³,Not specified,188,172
+3405_9,0.000120,mm³,Not specified,188,172
+3502_1,0.000058,mm³,Not specified,1332,1328
+028_1,0.000181,mm³,Not specified,4744,4744
+2307,0.000861,mm³,Not specified,248,218
+2309,0.000817,mm³,Not specified,24,12
+2308,0.000421,mm³,Not specified,24,12
+2311,0.000166,mm³,Not specified,24,12
+2310,0.000100,mm³,Not specified,24,12
+2310_1,0.000100,mm³,Not specified,24,12
+2303_1,0.019901,mm³,Not specified,2848,3448
+3408,0.001340,mm³,Not specified,48,28
+523_1_3,0.000883,mm³,Not specified,1412,1368
+523_1_4,0.000883,mm³,Not specified,1412,1368
+front_Side_Vert_Brace11_2,0.000651,mm³,Not specified,42,24
+BLOQUEO_BRACKET_1_3,0.000631,mm³,Not specified,30,16
+BLOQUEO_BRACKET_1_4,0.000631,mm³,Not specified,30,16
+2530_1,0.000904,mm³,Not specified,42080,76102
+1900001 ~PART1_1,0.000024,mm³,Not specified,756,692
+2530_2,0.000904,mm³,Not specified,42080,76102
+1900001 ~PART1_2,0.000024,mm³,Not specified,756,692
+2530_1_3,0.000904,mm³,Not specified,42080,76102
+1900001 ~PART1_1_3,0.000024,mm³,Not specified,756,692
+2530_1_4,0.000904,mm³,Not specified,42080,76102
+1900001 ~PART1_1_4,0.000024,mm³,Not specified,756,692
+455-20117031_1,0.000087,mm³,Not specified,996,980
+464,0.000011,mm³,Not specified,18,8
+1903,0.000298,mm³,Not specified,928,912
+464_1,0.000011,mm³,Not specified,18,8
+455-20117031_2,0.000087,mm³,Not specified,996,980
+464_2,0.000011,mm³,Not specified,18,8
+1903_1,0.000298,mm³,Not specified,928,912
+464_3,0.000011,mm³,Not specified,18,8
+455-20117031_1_3,0.000087,mm³,Not specified,996,980
+464_4,0.000011,mm³,Not specified,18,8
+1903_2,0.000298,mm³,Not specified,928,912
+464_5,0.000011,mm³,Not specified,18,8
+455-20117031_1_4,0.000087,mm³,Not specified,996,980
+464_6,0.000011,mm³,Not specified,18,8
+1903_3,0.000298,mm³,Not specified,928,912
+464_7,0.000011,mm³,Not specified,18,8
+458,0.000189,mm³,Not specified,1040,984
+459,0.000101,mm³,Not specified,694,668
+1901,0.000778,mm³,Not specified,2060,2004
+1902,0.000767,mm³,Not specified,3439,4078
+454_1,0.000044,mm³,Not specified,382,372
+454_2,0.000044,mm³,Not specified,382,372
+454_1_3,0.000044,mm³,Not specified,382,372
+454_1_4,0.000044,mm³,Not specified,382,372
+4002,0.001272,mm³,Not specified,2636,2596
+4002 (1),0.001272,mm³,Not specified,2636,2596
+4003,0.000691,mm³,Not specified,1388,1380
+4003 (1),0.000691,mm³,Not specified,1388,1380
+557,0.000271,mm³,Not specified,1432,1404
+557_1,0.000271,mm³,Not specified,1432,1404
+3401,0.004409,mm³,Not specified,500,472
+3403,0.000267,mm³,Not specified,188,172
+3403_1,0.000267,mm³,Not specified,188,172
+3401 (1),0.004409,mm³,Not specified,500,472
+3403_2,0.000267,mm³,Not specified,188,172
+3403_3,0.000267,mm³,Not specified,188,172
+3702_2,0.001354,mm³,Not specified,832,800
+3704_2,0.000088,mm³,Not specified,24,12
+473_1_3,0.000445,mm³,Not specified,1376,1372
+3703_1,0.000226,mm³,Not specified,832,800
+472_1_3,0.001151,mm³,Not specified,1152,1128
+474_1_3,0.000834,mm³,Not specified,2080,2044
+3702_1_3,0.001354,mm³,Not specified,832,800
+3704_1_3,0.000088,mm³,Not specified,24,12
+473_1_4,0.000445,mm³,Not specified,1376,1372
+3703_2,0.000226,mm³,Not specified,832,800
+472_1_4,0.001151,mm³,Not specified,1152,1128
+474_1_4,0.000834,mm³,Not specified,2080,2044
+2203_1,0.025578,mm³,Not specified,4096,4084
+3411,0.000731,mm³,Not specified,48,28
+518_2,0.000094,mm³,Not specified,1312,1308
+492_1,0.001138,mm³,Not specified,6368,6352
+2119,0.000406,mm³,Not specified,2260,2256
+442_1,0.001277,mm³,Not specified,7304,7284
+2119_1,0.000406,mm³,Not specified,2260,2256
+442_2,0.001277,mm³,Not specified,7304,7284
+2119_2,0.000406,mm³,Not specified,2260,2256
+496,0.000782,mm³,Not specified,4036,4032
+496 (1),0.001094,mm³,Not specified,14036,14060
+496_1,0.002808,mm³,Not specified,7938,7964
+Round Manhole Handle_1,0.000021,mm³,Not specified,536,508
+Round Manhole Handle_2,0.000021,mm³,Not specified,536,508
+496_2,0.000782,mm³,Not specified,4036,4032
+496 (1)_1,0.001094,mm³,Not specified,14036,14060
+496_3,0.002808,mm³,Not specified,7938,7964
+Round Manhole Handle_1_3,0.000021,mm³,Not specified,536,508
+Round Manhole Handle_1_4,0.000021,mm³,Not specified,536,508
+492_2,0.001138,mm³,Not specified,6368,6352
+2119_3,0.000406,mm³,Not specified,2260,2256
+3804_1,0.000006,mm³,Not specified,358,344
+3804_2,0.000006,mm³,Not specified,358,344
+3804_1_3,0.000006,mm³,Not specified,358,344
+3804_1_4,0.000006,mm³,Not specified,358,344
+3813,0.000298,mm³,Not specified,2888,2876
+3804_1_5,0.000006,mm³,Not specified,358,344
+3804_1_6,0.000006,mm³,Not specified,358,344
+3804_1_7,0.000006,mm³,Not specified,358,344
+3804_1_8,0.000006,mm³,Not specified,358,344
+3802,0.000324,mm³,Not specified,3024,3012
+654_1,0.000372,mm³,Not specified,1764,1696
+12X10X6 FRONTCOVER_1,0.000177,mm³,Not specified,48,28
+519_2,0.000054,mm³,Not specified,668,660
+48233155_75_half_cplng_cs_1,0.000011,mm³,Not specified,908,904
+48233155_75_half_cplng_cs_2,0.000011,mm³,Not specified,908,904
+021_1,0.000338,mm³,Not specified,3636,3608
+3507,0.000132,mm³,Not specified,1088,1048
+3507_1,0.000132,mm³,Not specified,1088,1048
+2109,0.002080,mm³,Not specified,3924,3892
+3833,0.000115,mm³,Not specified,2854,2852
+3804_1_9,0.000006,mm³,Not specified,358,344
+3804_1_10,0.000006,mm³,Not specified,358,344
+3804_1_11,0.000006,mm³,Not specified,358,344
+3804_1_12,0.000006,mm³,Not specified,358,344
+2101_1,0.012851,mm³,Not specified,12368,12344
+2105A,0.001622,mm³,Not specified,1196,1176
+2105A_1,0.001622,mm³,Not specified,1196,1176
+2102,0.001874,mm³,Not specified,376,348
+2102_1,0.001874,mm³,Not specified,376,348
+2104,0.001590,mm³,Not specified,24,12
+2104_1,0.001590,mm³,Not specified,24,12
+516_1,0.000056,mm³,Not specified,508,496
+516_2,0.000056,mm³,Not specified,508,496
+516_1_3,0.000056,mm³,Not specified,508,496
+516_1_4,0.000056,mm³,Not specified,508,496
+519_1_3,0.000054,mm³,Not specified,668,660
+519_1_4,0.000054,mm³,Not specified,668,660
+519_1_5,0.000054,mm³,Not specified,668,660
+691,0.000677,mm³,Not specified,900,860
+519_1_6,0.000054,mm³,Not specified,668,660
+2106+,0.003102,mm³,Not specified,284,256
+PerimeterBrace3_1,0.000418,mm³,Not specified,24,12
+PerimeterBrace3_2,0.000418,mm³,Not specified,24,12
+PerimeterBrace4_1,0.000328,mm³,Not specified,24,12
+2401_1,0.018182,mm³,Not specified,3332,3240
+2402_1,0.001427,mm³,Not specified,282,246
+2402_2,0.001427,mm³,Not specified,282,246
+2402_1_3,0.001427,mm³,Not specified,282,246
+2402_1_4,0.001427,mm³,Not specified,282,246
+2402_1_5,0.001427,mm³,Not specified,282,246
+525_1,0.000039,mm³,Not specified,502,492
+525_2,0.000039,mm³,Not specified,502,492
+525_1_3,0.000039,mm³,Not specified,502,492
+525_1_4,0.000039,mm³,Not specified,502,492
+526_1,0.000220,mm³,Not specified,816,776
+526_2,0.000220,mm³,Not specified,816,776
+526_1_3,0.000220,mm³,Not specified,816,776
+526_1_4,0.000220,mm³,Not specified,816,776
+367,0.000254,mm³,Not specified,36,20
+367_1,0.000254,mm³,Not specified,36,20
+367_2,0.000254,mm³,Not specified,36,20
+367_3,0.000254,mm³,Not specified,36,20
+367_4,0.000254,mm³,Not specified,36,20
+367_5,0.000254,mm³,Not specified,36,20
+367_6,0.000254,mm³,Not specified,36,20
+367_7,0.000254,mm³,Not specified,36,20
+367_8,0.000254,mm³,Not specified,36,20
+367_9,0.000254,mm³,Not specified,36,20
+367_10,0.000254,mm³,Not specified,36,20
+367_11,0.000254,mm³,Not specified,36,20
+3512,0.000954,mm³,Not specified,542,528
+3513,0.001325,mm³,Not specified,36,20
+3513_1,0.001325,mm³,Not specified,36,20
+3512_1,0.000954,mm³,Not specified,542,528
+3513_2,0.001325,mm³,Not specified,36,20
+3512_2,0.000954,mm³,Not specified,542,528
+3512_3,0.000954,mm³,Not specified,542,528
+3513_3,0.001325,mm³,Not specified,36,20
+STUD 0.375 _2_1_3,0.000004,mm³,Not specified,278,272
+61000_2,0.000002,mm³,Not specified,278,272

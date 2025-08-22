@@ -1,0 +1,24 @@
+Component,Volume,Unit,Material,Vertices,Faces
+Top flat,0.008347,mm³,Not specified,400,356
+4x4x.375-Angle left side top_Default<As Machined>,0.000679,mm³,Not specified,2150,2128
+Lug,0.000066,mm³,Not specified,482,468
+3x 1.375-Channel -3in_Default<As Machined>,0.000086,mm³,Not specified,668,640
+3x 1.375-Channel -3in_Default<As Machined>_1,0.000086,mm³,Not specified,668,640
+4x4x.375-Angle left side top_Default<As Machined>_1,0.000679,mm³,Not specified,2150,2128
+Lug_1,0.000066,mm³,Not specified,482,468
+3x 1.375-Channel -3in_Default<As Machined>_2,0.000086,mm³,Not specified,668,640
+3x 1.375-Channel -3in_Default<As Machined>_3,0.000086,mm³,Not specified,668,640
+Rod .75,0.000065,mm³,Not specified,396,388
+Rod .75_1,0.000065,mm³,Not specified,396,388
+4X4X375 Angle_Default<As Machined>,0.001094,mm³,Not specified,1226,1204
+4X4X375 Angle_Default<As Machined>_1,0.001094,mm³,Not specified,1226,1204
+4X4X375 Angle_Default<As Machined>_2,0.001094,mm³,Not specified,1226,1204
+Rod .75_2,0.000065,mm³,Not specified,396,388
+Rod .75_3,0.000065,mm³,Not specified,396,388
+Bottom flat,0.009209,mm³,Not specified,400,356
+4X4X375 Angle_Default<As Machined>_3,0.001094,mm³,Not specified,1226,1204
+Brace,0.001180,mm³,Not specified,256,236
+Flat bar brace,0.000194,mm³,Not specified,24,12
+Flat bar brace_1,0.000194,mm³,Not specified,24,12
+Flat bar brace_2,0.000194,mm³,Not specified,24,12
+Flat bar brace_3,0.000194,mm³,Not specified,24,12

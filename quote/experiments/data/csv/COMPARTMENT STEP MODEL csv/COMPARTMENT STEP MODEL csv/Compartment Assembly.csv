@@ -1,0 +1,27 @@
+Job,Item,Material,Espesor,Cantidad,OCR,Clase,Longitud,Ancho,Alto,Volumen,Área Superficial,Masa
+Compartment Assembly,Comp-Right Side,Steel,3.6454000000000026,1,Compartment Assembly-Comp-Right Side,Sin clase,3.6454000000000026,37.000000000000014,96,436.46817535710744,837.6857859710002,56.146631170402536
+Compartment Assembly,Comp-Left Side,Steel,3.6454000000000057,1,Compartment Assembly-Comp-Left Side,Sin clase,3.6454000000000057,37,96,436.46467954960815,837.6857977346253,56.146181474810994
+Compartment Assembly,Comp-Center Barrier,Steel,0.8749999999999991,1,Compartment Assembly-Comp-Center Barrier,Sin clase,0.8749999999999991,35.75000000000001,95.75000000000001,375.17105018701494,720.2128924743728,48.26145815
+Compartment Assembly,Comp-Front Sill Bottom,Steel,1.625000000000053,1,Compartment Assembly-Comp-Front Sill Bottom,Sin clase,1.625000000000053,91.99999999999997,13.770400000000029,153.31734060754096,295.51865556735896,19.722519672999116
+Compartment Assembly,Comp-Left Door,Steel,0.9999999999999944,1,Compartment Assembly-Comp-Left Door,Sin clase,0.9999999999999944,38.9579,79.74999999999996,342.4027597680145,657.2455125,44.04619294108541
+Compartment Assembly,Comp-Compartment Cover,Steel,2.7500000000000018,1,Compartment Assembly-Comp-Compartment Cover,Sin clase,36,98.74999999999997,2.7500000000000018,444.0389121655958,852.0787640579308,57.12051974
+Compartment Assembly,Comp-Rear Brace Bottom,Steel,2.6249999999999996,1,Compartment Assembly-Comp-Rear Brace Bottom,Sin clase,2.6249999999999996,97.75000000000003,3.050000000000008,53.56646882794056,104.5789028505702,6.890712629672297
+Compartment Assembly,Comp-Right Door,Steel,0.8749999999999992,1,Compartment Assembly-Comp-Right Door,Sin clase,0.8749999999999992,53.25,79.74999999999996,463.33974145838636,888.8324711585842,59.60335034500255
+Compartment Assembly,Comp-Front Sill Top,Steel,1.6250000000000089,1,Compartment Assembly-Comp-Front Sill Top,Sin clase,1.6250000000000089,94.50000000000001,3.6454000000000053,56.03132944574988,109.43647031786503,7.207788714042848
+Compartment Assembly,VT-5689-Door Handle Stainless 48-5655XSS,Steel,2.2499999999999996,1,Compartment Assembly-VT-5689-Door Handle Stainless 48-5655XSS,Sin clase,5.139213988829345,2.2499999999999996,8.187480720326263,5.178962288096313,4.2969952431601826,0.6662141751738432
+Compartment Assembly,Comp-Rear Brace Top- Extra Tall,Steel,3.645399999999998,1,Compartment Assembly-Comp-Rear Brace Top- Extra Tall,Sin clase,3.645399999999998,97.75,6.895400000000008,102.25777588123898,198.18540442837713,13.154291540298702
+Compartment Assembly,VT-7309- R.E.A .5'''' Captive Penta Head Door Locking Bolt,Steel,0.37500000000000006,1,Compartment Assembly-VT-7309- R.E.A .5'''' Captive Penta Head Door Locking Bolt,Sin clase,0.37500000000000006,0.875,0.9200294462084841,0.20859702039772782,0.21786609992637185,0.026833617268735968
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+Comp-Right Side,436.46817535710744,,,,,,,,,,,
+Comp-Left Side,436.46467954960815,,,,,,,,,,,
+Comp-Center Barrier,375.17105018701494,,,,,,,,,,,
+Comp-Front Sill Bottom,153.31734060754096,,,,,,,,,,,
+Comp-Left Door,342.4027597680145,,,,,,,,,,,
+Comp-Compartment Cover,444.0389121655958,,,,,,,,,,,
+Comp-Rear Brace Bottom,53.56646882794056,,,,,,,,,,,
+Comp-Right Door,463.33974145838636,,,,,,,,,,,
+Comp-Front Sill Top,56.03132944574988,,,,,,,,,,,
+VT-5689-Door Handle Stainless 48-5655XSS,5.178962288096313,,,,,,,,,,,
+Comp-Rear Brace Top- Extra Tall,102.25777588123898,,,,,,,,,,,
+VT-7309- R.E.A .5'''' Captive Penta Head Door Locking Bolt,0.20859702039772782,,,,,,,,,,,
